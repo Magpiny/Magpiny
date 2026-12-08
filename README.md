@@ -72,3 +72,5 @@ Everything `htop`, `upower -i`, and `lscpu` show separately, in one lightweight 
   <img src="./profile/stats.svg" width="49%" alt="GitHub stats" />
   <img src="./profile/top-langs.svg" width="42%" alt="Top languages" />
 </div>
+
+[![Magpiny's GitHub stats](https://gitshine.com/card/Magpiny)](https://gitshine.com/stats/Magpiny)
