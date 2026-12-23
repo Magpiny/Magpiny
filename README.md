@@ -1,76 +1,49 @@
 <div align="center">
-  <img src="https://avatars.githubusercontent.com/u/48335067?v=4" width="120" alt="Wanjare Samuel" /><br/>
 
-  # Wanjare Samuel
+# Wanjare Samuel
 
-  **Software Developer · Computer Trainer**
+**Systems & Native Application Developer · Computer Trainer**
 
-  Native, resource-conscious software for Linux and Android — mostly C++23, occasionally Kotlin. When I'm not writing code, I'm teaching it.
+Building fast, resource-conscious native software across Linux, Windows, macOS, WebAssembly, and Android — mostly in **C++23**. When I'm not shipping code, I'm teaching it — or out putting unreasonable miles on a bicycle.
 
-  📍 Nairobi, Kenya
+Kisumu, Kenya · [magpiny.dev](https://www.magpiny.dev) · [X (@mag_piny)](https://x.com/mag_piny) · [Email](mailto:samuelwanjare@protonmail.com)
 
-  [![Website](https://img.shields.io/badge/Website-000000?style=flat-square&logo=googlechrome&logoColor=white)](https://www.magpiny.dev)
-  [![X](https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/mag_piny)
 </div>
+
+---
+
+### Selected Work
+
+| Project | Description | Stack |
+| :--- | :--- | :--- |
+| **[Dobar](https://github.com/Magpiny/dobar)** | Cross-platform music library, 4K/8K video & IPTV player with synced lyrics, adaptive dual UI, and GPU/CPU fallback | `C++23` · `Qt 6` · `libmpv` · `SQLite` |
+| **[Malama](https://github.com/Magpiny/malama)** | Native Linux chat client for local Ollama LLMs (~20 MB idle RAM, non-blocking token streaming, zero-dependency Markdown) | `C++23` · `wxWidgets` · `Boost.Asio` · `SQLite` |
+| **[ChartPlus](https://github.com/Magpiny/chartplus)** / **[ChartPlusJS](https://github.com/Magpiny/chartplusjs)** | High-throughput C++ charting engine for real-time data & publication-grade reports, compiled to WebAssembly for the web | `C++23` · `WebAssembly` · `TypeScript` |
+| **[Uyawa](https://github.com/Magpiny/uyawa)** | Featherweight, low-latency text and code editor engineered for both legacy and modern hardware | `C++23` |
+| **[Sysmon](https://github.com/Magpiny/sysmon)** | Lightweight native Linux system monitor — live CPU/memory telemetry, battery health, disks, and processes | `C++23` · `Linux` |
+| **[Notafo](https://github.com/Magpiny/NotesApp)** | Local-first Android productivity suite (Markdown notes, Kanban tasks, focus timers) with zero network permissions | `Kotlin` · `Jetpack Compose` · `Material 3` |
+
+---
+
+### Engineering Stack
+
+| Area | Technologies |
+| :--- | :--- |
+| **Languages** | `C++23` · `TypeScript` · `Kotlin` · `Python` |
+| **Desktop & Mobile UI** | `Qt 6 (QML / Quick)` · `wxWidgets` · `Jetpack Compose` |
+| **Systems, Media & Data** | `WebAssembly` · `libmpv / FFmpeg` · `Boost.Asio` · `SQLite (FTS5)` · `Linux / Wayland` |
+| **Build & Release** | `CMake` · `Ninja` · `GitHub Actions` (`AppImage`, `Flatpak`, `.deb`, `AUR`, `.msi`, `.dmg`) · `Neovim` |
+
+---
+
+### How I Build
+
+- **Native first, zero Electron** — respect the user's RAM, battery, and older hardware.
+- **Ship real packages** — every desktop release ships tested, ready-to-install binaries across Linux, Windows, and macOS.
+- **Local-first by default** — no mandatory clouds, no telemetry, no bloat.
 
 <br/>
 
-🔭 Actively building **[Malama](https://github.com/Magpiny/malama)** — now at v0.2.7, working toward a public v0.3 release.
-
----
-
-## Featured Work
-
-### 🗒️ [Notafo](https://github.com/Magpiny/NotesApp)
-*Notes · Tasks · Focus — a local-first productivity app for Android*
-
-No network permissions, no analytics, no cloud sync — everything stays on-device. A Markdown editor with syntax-highlighted code blocks, Kanban-style task boards with live subtask progress, multi-stage reminders, and built-in focus sessions, wrapped in Material 3.
-
-[![License](https://img.shields.io/github/license/Magpiny/NotesApp?style=flat-square)](https://github.com/Magpiny/NotesApp)
-[![Last Commit](https://img.shields.io/github/last-commit/Magpiny/NotesApp?style=flat-square)](https://github.com/Magpiny/NotesApp)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
-![Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
-
-### 💬 [Malama](https://github.com/Magpiny/malama)
-*Native Linux chat client for local LLMs — no cloud, no browser, no compromise*
-
-A desktop client for Ollama that behaves like a native app should: it idles around 20 MB of RAM, streams tokens over a non-blocking Boost.Asio socket, and renders Markdown with its own zero-dependency parser. Sessions persist to SQLite, the model list populates live from your local Ollama instance, and a reasoning-block filter keeps `<think>` output out of the way.
-
-[![License](https://img.shields.io/github/license/Magpiny/malama?style=flat-square)](https://github.com/Magpiny/malama)
-[![Last Commit](https://img.shields.io/github/last-commit/Magpiny/malama?style=flat-square)](https://github.com/Magpiny/malama)
-[![Version](https://img.shields.io/github/v/tag/Magpiny/malama?style=flat-square&label=version)](https://github.com/Magpiny/malama/tags)
-![C++23](https://img.shields.io/badge/C%2B%2B23-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-
-### 📊 [sysinfoviewer](https://github.com/Magpiny/sysinfoviewer)
-*A system monitor that doesn't need a terminal*
-
-Everything `htop`, `upower -i`, and `lscpu` show separately, in one lightweight native window: live CPU and memory charts, UPower-grade battery detail (health, cycles, vendor, serial), disk usage, running processes, and installed applications.
-
-[![AUR version](https://img.shields.io/aur/version/sysinfoviewer.svg?style=flat-square)](https://aur.archlinux.org/packages/sysinfoviewer)
-[![License](https://img.shields.io/github/license/Magpiny/sysinfoviewer?style=flat-square)](https://github.com/Magpiny/sysinfoviewer)
-[![Last Commit](https://img.shields.io/github/last-commit/Magpiny/sysinfoviewer?style=flat-square)](https://github.com/Magpiny/sysinfoviewer)
-
----
-
-## Tech Stack
-
-![C++](https://img.shields.io/badge/C%2B%2B23-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Javascript](https://img.shields.io/badge/JavaScript-F7DF1E?&logo=javascript&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![CachyOS](https://img.shields.io/badge/CachyOS-1793D1?style=flat-square&logo=archlinux&logoColor=white)
-![wxWidgets](https://img.shields.io/badge/wxWidgets-2E8B57?style=flat-square)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
-![Neovim](https://img.shields.io/badge/Neovim-57A143?style=flat-square&logo=neovim&logoColor=white)
-![CMake](https://img.shields.io/badge/CMake-064F8C?style=flat-square&logo=cmake&logoColor=white)
-
----
-
 <div align="center">
-  <img src="./profile/stats.svg" width="49%" alt="GitHub stats" />
-  <img src="./profile/top-langs.svg" width="42%" alt="Top languages" />
+  <sub>Code lean · Ride far · Respect the hardware.</sub>
 </div>
-
-[![Magpiny's GitHub stats](https://gitshine.com/card/Magpiny)](https://gitshine.com/stats/Magpiny)
