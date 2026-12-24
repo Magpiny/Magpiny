@@ -1,6 +1,6 @@
 <div align="center">
 
-# Wanjare Samuel
+# Magpiny BO
 
 **Systems & Native Application Developer · Computer Trainer**
 
